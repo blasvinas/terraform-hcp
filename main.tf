@@ -12,5 +12,5 @@ terraform {
 
 
 resource "aws_security_group" "sg01" {
-  name = "sg02"
+  name = "sg01"
 }
